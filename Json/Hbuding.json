@@ -1,0 +1,588 @@
+{
+  "spider": "https://g.33445500.xyz/https://github.com/li-zh02/buliangli-TV/raw/refs/heads/main/jar/spider23.jar",
+  "wallpaper": "https://t.alcy.cc/ycy",
+  "logo": "https://files.seeusercontent.com/2026/12/07/Y0jw/favicon.webp",
+  "sites": [
+    {
+      "key": "douban",
+      "name": "H丨豆瓣热播丨影视",
+      "group": "影视",
+      "type": 3,
+      "api": "csp_Douban",
+      "filter": null,
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "panpan4k",
+      "name": "布丁丨多盘𝟰𝐊丨影视",
+      "group": "影视",
+      "type": 3,
+      "api": "./py/多盘4K.py",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": "{\"mode\": \"\", \"uc_cookie\": \"\", \"quark_cookie\": \"\", \"fast\": \"1\"}"
+    },
+    {
+      "key": "xifan4k",
+      "name": "布丁丨粥聚合𝟰𝐊丨影视",
+      "group": "影视",
+      "type": 3,
+      "api": "./py/稀饭聚合4k.py",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "{\"home_source\":\"gg\"}"
+    },
+    {
+      "key": "gulu4k",
+      "name": "布丁丨沽撸𝟰𝐊丨影视",
+      "group": "影视",
+      "type": 3,
+      "api": "csp_Gulu",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xinjuzhi4k",
+      "name": "布丁丨橘浆𝟰𝐊丨影视",
+      "group": "影视",
+      "type": 3,
+      "api": "csp_Juzhi",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "yezi4k",
+      "name": "布丁丨揶子𝟰𝐊丨影视",
+      "group": "影视",
+      "type": 3,
+      "api": "csp_Yezi",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "muqixinghe4k",
+      "name": "布丁丨夜启𝟰𝐊丨影视",
+      "group": "影视",
+      "type": 3,
+      "api": "csp_Muqi",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "keke",
+      "name": "布丁丨巧克豆丨影视",
+      "group": "影视",
+      "type": 3,
+      "api": "./py/可可影视.py",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "dabaixiong",
+      "name": "布丁丨大百熊丨影视",
+      "group": "影视",
+      "type": 3,
+      "api": "csp_Dabaixiong",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "bvjuyuan",
+      "name": "布丁丨BV映厅丨影视",
+      "group": "影视",
+      "type": 3,
+      "api": "csp_Bvjuyuan",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jinpai",
+      "name": "布丁丨金奖丨影视",
+      "group": "影视",
+      "type": 3,
+      "api": "csp_Jinpai",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "bilibili",
+      "name": "布丁丨叭哩叭哩丨动漫",
+      "group": "动漫",
+      "type": 3,
+      "api": "csp_Bilibili",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "gonghe",
+      "name": "布丁丨联和丨动漫",
+      "group": "动漫",
+      "type": 3,
+      "api": "csp_Gonghe",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "bashi",
+      "name": "布丁丨嘟嘟车丨动漫",
+      "group": "动漫",
+      "type": 3,
+      "api": "csp_Bashi",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hamigua",
+      "name": "布丁丨甜瓜丨动漫",
+      "group": "动漫",
+      "type": 3,
+      "api": "csp_Hamigua",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "mifun",
+      "name": "布丁丨米粉丨动漫",
+      "group": "动漫",
+      "type": 3,
+      "api": "./py/MiFun动漫.py",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hongguo",
+      "name": "布丁丨虹果丨短剧",
+      "group": "短剧",
+      "type": 3,
+      "api": "./py/红果.py",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xingya",
+      "name": "布丁丨星苗丨短剧",
+      "group": "短剧",
+      "type": 3,
+      "api": "csp_Xingya",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "kuwo",
+      "name": "布丁丨帅俺丨音乐",
+      "group": "音乐",
+      "type": 3,
+      "api": "csp_Kuwo",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "kugoumv",
+      "name": "布丁丨俊汪MV丨音乐",
+      "type": 3,
+      "api": "csp_KugouMV",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "group": "音乐",
+      "filter": null
+    },
+    {
+      "key": "yitingshuwang",
+      "name": "布丁丨简单听书网丨听书",
+      "group": "听书",
+      "type": 3,
+      "api": "csp_Yiting",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ximalaya",
+      "name": "布丁丨昆仑山脉丨听书",
+      "group": "听书",
+      "type": 3,
+      "api": "csp_Ximalaya",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "yueting",
+      "name": "布丁丨愉快听丨听书",
+      "group": "听书",
+      "type": 3,
+      "api": "csp_Yueting",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "tingyou",
+      "name": "布丁丨听伙伴丨听书",
+      "group": "听书",
+      "type": 3,
+      "api": "csp_Tingyou",
+      "filter": null,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "lives": [
+    {
+      "name": "直播",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv4.txt"
+    }
+  ],
+  "parses": [
+    {
+      "name": "4K解析",
+      "type": "1",
+      "url": "http://zhuimi.xn--v4q818bf34b.com/moyu/zhuimi?token=gKZXJs5f&url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇异",
+          "iqiyi",
+          "youku",
+          "优酷",
+          "bilibili",
+          "哔哩哔哩",
+          "yk",
+          "mgtv",
+          "芒果"
+        ]
+      }
+    },
+    {
+      "name": "极速解析",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url="
+    },
+    {
+      "name": "备用解析",
+      "type": 0,
+      "url": "https://jiexi.789jiexi.com/?url="
+    }
+  ],
+  "flags": [
+    "youku",
+    "qq",
+    "iqiyi",
+    "letv",
+    "sohu",
+    "tudou",
+    "pptv",
+    "mgtv",
+    "wasu",
+    "bilibili",
+    "cntv",
+    "xigua",
+    "douyin"
+  ],
+  "ijk": [
+    {
+      "group": "硬解码",
+      "options": [
+        {
+          "category": 4,
+          "name": "mediacodec",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-all-videos",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-hevc",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-auto-rotate",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-handle-resolution-change",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-sync",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "start-on-prepared",
+          "value": "1"
+        },
+        {
+          "category": 1,
+          "name": "fflags",
+          "value": "fastseek"
+        },
+        {
+          "category": 4,
+          "name": "max-buffer-size",
+          "value": "5242880"
+        },
+        {
+          "category": 4,
+          "name": "packet-buffering",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "reconnect",
+          "value": "5"
+        },
+        {
+          "category": 4,
+          "name": "framedrop",
+          "value": "2"
+        },
+        {
+          "category": 2,
+          "name": "skip_loop_filter",
+          "value": "8"
+        },
+        {
+          "category": 2,
+          "name": "skip_frame",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "soundtouch",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "sync-audio",
+          "value": "1"
+        },
+        {
+          "category": 1,
+          "name": "dns_cache_timeout",
+          "value": "600000"
+        },
+        {
+          "category": 4,
+          "name": "overlay-format",
+          "value": "842225234"
+        },
+        {
+          "category": 4,
+          "name": "enable-accurate-seek",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "opensles",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "group": "软解码",
+      "options": [
+        {
+          "category": 4,
+          "name": "mediacodec",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-hevc",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-auto-rotate",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-handle-resolution-change",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "start-on-prepared",
+          "value": "1"
+        },
+        {
+          "category": 1,
+          "name": "fflags",
+          "value": "fastseek"
+        },
+        {
+          "category": 4,
+          "name": "max-buffer-size",
+          "value": "5242880"
+        },
+        {
+          "category": 4,
+          "name": "packet-buffering",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "reconnect",
+          "value": "5"
+        },
+        {
+          "category": 4,
+          "name": "framedrop",
+          "value": "2"
+        },
+        {
+          "category": 2,
+          "name": "skip_loop_filter",
+          "value": "16"
+        },
+        {
+          "category": 2,
+          "name": "skip_frame",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "soundtouch",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "sync-audio",
+          "value": "1"
+        },
+        {
+          "category": 1,
+          "name": "dns_cache_timeout",
+          "value": "600000"
+        },
+        {
+          "category": 4,
+          "name": "overlay-format",
+          "value": "842225234"
+        },
+        {
+          "category": 4,
+          "name": "enable-accurate-seek",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "opensles",
+          "value": "0"
+        }
+      ]
+    }
+  ],
+  "ads": [
+    "mimg.0c1q0l.cn",
+    "www.googletagmanager.com",
+    "www.google-analytics.com",
+    "mc.usihnbcq.cn",
+    "mg.g1mm3d.cn",
+    "mscs.svaeuzh.cn",
+    "cnzz.hhttm.top",
+    "tp.vinuxhome.com",
+    "cnzz.mmstat.com",
+    "www.baihuillq.com",
+    "s23.cnzz.com",
+    "z3.cnzz.com",
+    "c.cnzz.com",
+    "stj.v1vo.top",
+    "z12.cnzz.com",
+    "img.mosflower.cn",
+    "tips.gamevvip.com",
+    "ehwe.yhdtns.com",
+    "xdn.cqqc3.com",
+    "www.jixunkyy.cn",
+    "sp.chemacid.cn",
+    "hm.baidu.com",
+    "s9.cnzz.com",
+    "z6.cnzz.com",
+    "um.cavuc.com",
+    "mav.mavuz.com",
+    "wofwk.aoidf3.com",
+    "z5.cnzz.com",
+    "xc.hubeijieshikj.cn",
+    "tj.tianwenhu.com",
+    "xg.gars57.cn",
+    "k.jinxiuzhilv.com",
+    "ppl.xunzhuo123.com",
+    "xomk.jiangjunmh.top",
+    "img.xunzhuo123.com",
+    "z1.cnzz.com",
+    "s13.cnzz.com",
+    "xg.huataisangao.cn",
+    "z7.cnzz.com",
+    "z2.cnzz.com",
+    "s96.cnzz.com",
+    "q11.cnzz.com",
+    "thy.dacedsfa.cn",
+    "xg.whsbpw.cn",
+    "s19.cnzz.com",
+    "z8.cnzz.com",
+    "s4.cnzz.com",
+    "f5w.as12df.top",
+    "www.92424.cn",
+    "k.wudejia.com",
+    "vivovip.mmszxc.top",
+    "qiu.xixiqiu.com",
+    "cdnjs.hnfenxun.com",
+    "cms.qdwght.com"
+  ]
+}
